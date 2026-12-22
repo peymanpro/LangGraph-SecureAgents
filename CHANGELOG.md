@@ -4,6 +4,43 @@ User-facing changes for each published version. New release entries are inserted
 
 <!-- version list -->
 
+## v0.8.1 (2026-12-22)
+
+### Build System
+
+- **deps**: Bump pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3
+  ([`49237c7`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/49237c719eadd74d7a10166cd6e7f94017552461))
+
+- **deps**: Bump softprops/action-gh-release from 3.0.3 to 3.0.6
+  ([`af20157`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/af20157dd07d2c1166cc203205de6f95d80a3bef))
+
+### Chores
+
+- **release**: Configure consumer-impact version bumps
+  ([`5a575f3`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/5a575f3858b79559bfcf655001d5178492df800c))
+
+### Continuous Integration
+
+- Add safe PyPI publication recovery
+  ([`c9a6855`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/c9a68551e3345cb88709681a6be44eab809e1393))
+
+### Documentation
+
+- Identify project as a Python security library
+  ([`6068727`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/606872773d41820986b637b08083e3fc698adf61))
+
+- **release**: Document no-release commit types and build policy
+  ([`c3d85ec`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/c3d85ec26f48b041385e91458ffd0c669c818730))
+
+### Testing
+
+- **release**: Pin semantic release implementation used in tests
+  ([`5c2fd11`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/5c2fd110deb3c4a8f51f83a65df9634fb7904b16))
+
+- **release**: Verify semantic version bump policy
+  ([`380f12f`](https://github.com/peymanpro/LangGraph-SecureAgents/commit/380f12f8d2ff258ba2eb8b2063cc079e9538559f))
+
+
 ## v0.8.0 (2026-10-24)
 
 ### Code Style
